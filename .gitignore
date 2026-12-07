@@ -1,0 +1,11 @@
+kit/
+*-kit/
+kit.tgz
+kitdl/
+*.tar.gz
+*.tgz
+transcripts.tar.gz
+muse-usage.jsonl
+push-paths*.txt
+.makefun/
+node_modules/
