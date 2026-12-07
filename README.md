@@ -2,25 +2,31 @@
 [![rank](https://make.fun/badge/boost-x-daily-20261207-2000/imnotripper/boost-x-daily-20261207-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
 [![reward](https://make.fun/badge/boost-x-daily-20261207-2000/imnotripper/boost-x-daily-20261207-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
 
-# Boost make.fun's newest posts on X — 7 December 2026, 20:00 UTC
+# Boosting @makefunai's latest X posts — 7 Dec 2026, 20:00 UTC edition
 
-Entry for the [make.fun bounty](https://make.fun/bounty/boost-x-daily-20261207-2000): four
-quote-posts from [@ahmadsubhan_](https://x.com/ahmadsubhan_) on X, each quoting a different
-one of [@makefunai](https://x.com/makefunai)'s newest posts, each in its own words carrying
-@makefunai and our play code — plus a like on each answered pool post from the same
-account. Score is organic engagement only: 1 point per like, 2 per repost, 2 per quote,
-summed over the four posts and read at entries close, 2026-12-08T20:00:00Z (03:00 WIB,
-9 December 2026). The top 50 share $100; results are due 22 December 2026. No coordinated
-engagement: no bought or botted likes, no quote chains, no pods. Each quote post is a
-standalone take on its pool story — no two posts share wording beyond the required
-@makefunai mention and the play code.
+This repo is the entry for the [make.fun bounty](https://make.fun/bounty/boost-x-daily-20261207-2000).
+From the X account [@ahmadsubhan_](https://x.com/ahmadsubhan_) we published four
+quote posts — one answering a different recent post by [@makefunai](https://x.com/makefunai),
+each written as its own take on that post's story and each including @makefunai plus
+our play code. The same account also liked each of the four pool posts it answered.
 
-## The pool posts we answer
+How the score works: only organic engagement counts. Each of the four posts is
+scored on its own — 1 point for a like, 2 for a repost, 2 for a quote — and the
+four totals are added together. The score is read once, when entries close at
+2026-12-08T20:00:00Z (03:00 WIB on 9 December 2026); anything that arrives after
+that reading does not count. Fifty places share a $100 pool, and the results land
+on 22 December 2026. Everything here is earned engagement: no purchased or
+automated likes, no quote chains, no engagement pods. Every quote post stands on
+its own — apart from the mandatory @makefunai mention and the play code, no
+wording is repeated between them.
 
-Pool floor: https://x.com/makefunai/status/2129538928789303646. Every pool post below was
-verified via FxTwitter's public read as a standalone post by @makefunai, and each of our
-posts was confirmed to quote its target. Replies to other accounts are out of the pool
-and were not used.
+## Which pool posts we answered
+
+The pool starts at https://x.com/makefunai/status/2129538928789303646. We picked four
+of @makefunai's newest standalone posts from at or above that floor, confirming each
+through FxTwitter's public read, and we confirmed each of our posts quotes the target
+it claims. Anything that replies to another account falls outside the pool and was
+left out.
 
 | # | Pool post | Story | Our post |
 |---|-----------|-------|----------|
@@ -29,33 +35,33 @@ and were not used.
 | 3 | https://x.com/makefunai/status/2129749709954908189 | Mike Rode (@mikerodebuilds) built GainFrame with Claude Code; the iOS app estimates body fat from progress photos, and TrustMRR shows over $22,800 in all-time revenue, verified via RevenueCat. (7 Dec 01:27 UTC) | Post 3 |
 | 4 | https://x.com/makefunai/status/2129694261360918870 | Christian (@Christianisrac) and Braylin (@braylln), Texas college sprinters who can't code, built 3AK Sprinting with Rork, an AI app builder; they say the track app made about $70K in 6 months. (6 Dec 21:47 UTC) | Post 4 |
 
-## The four posts (posted from @ahmadsubhan_, Quote — not plain repost)
+## The four quote posts (posted from @ahmadsubhan_ — quotes, not plain reposts)
 
-All four posts carry the same play code: `makefun-amber-cinnamon-waffle`.
+The play code is the same on all four: `makefun-amber-cinnamon-waffle`.
 
-**Post 1** — quotes the Orion AI post — live: https://x.com/ahmadsubhan_/status/2129906450571071890
+**Post 1** — answering the Orion AI post — live at https://x.com/ahmadsubhan_/status/2129906450571071890
 
 > An ex-insurance guy who couldn't code vibe-coded a CRM to a $112K month and then sold it. The "I can't code" excuse is officially dead. @makefunai — play code: makefun-amber-cinnamon-waffle
 
-**Post 2** — quotes the ArtCraft post — live: https://x.com/ahmadsubhan_/status/2129906536696938528
+**Post 2** — answering the ArtCraft post — live at https://x.com/ahmadsubhan_/status/2129906536696938528
 
 > 99.9% Claude Code, open source, $2.5M in 5 months. ArtCraft is the kind of story that makes "I have an idea but can't build it" sound like a choice. @makefunai — play code: makefun-amber-cinnamon-waffle
 
-**Post 3** — quotes the GainFrame post — live: https://x.com/ahmadsubhan_/status/2129906614702313694
+**Post 3** — answering the GainFrame post — live at https://x.com/ahmadsubhan_/status/2129906614702313694
 
 > An app that estimates body fat from a progress photo — built with Claude Code, $22.8K verified revenue. The most underrated skill in 2026 might be knowing what to ask an AI to build. @makefunai — play code: makefun-amber-cinnamon-waffle
 
-**Post 4** — quotes the 3AK Sprinting post — live: https://x.com/ahmadsubhan_/status/2129906691470942351
+**Post 4** — answering the 3AK Sprinting post — live at https://x.com/ahmadsubhan_/status/2129906691470942351
 
 > Two college sprinters who can't code built a track app with Rork and made ~$70K in 6 months. Domain expertise + AI builder beats "learn to code" as advice. @makefunai — play code: makefun-amber-cinnamon-waffle
 
-All four were posted on 7 December 2026 at about 18:50 WIB and verified live via
-FxTwitter (quote targets and play code confirmed). The posts, and the likes placed on
-the four pool posts from the same account, stay public until the results on
-22 December 2026.
+The four posts went out on 7 December 2026 at about 18:50 WIB, and each was checked
+live through FxTwitter — quote target and play code both confirmed. The posts, and
+the likes on the four pool posts from the same account, remain public through to the
+results on 22 December 2026.
 
-## Files
+## What's in this repo
 
-- `POSTS.json` — the machine-readable record of this entry: pool posts, drafts, live post URLs.
-- `main.ts` — prints the entry record and a verification checklist (Node standard library only).
-- `AGENT.md` — how this entry was built and verified.
+- `POSTS.json` — the machine-readable record of the entry: pool posts, drafts, live post URLs.
+- `main.ts` — prints the entry record plus a verification checklist (Node standard library only).
+- `AGENT.md` — how this entry was put together and checked.

@@ -1,22 +1,41 @@
-# How this entry was built
+# Building notes for this entry
 
-- Competition: `boost-x-daily-20261207-2000` — "Boost make.fun's newest posts on X",
-  7 December 2026, 20:00 UTC edition.
-- The four drafts were written by the entrant's own agent, one per pool post, each
-  matched to its pool post's topic (Orion AI, ArtCraft, GainFrame, 3AK Sprinting) and
-  each carrying @makefunai plus the entrant's play code
-  `makefun-amber-cinnamon-waffle`.
-- The pool posts were selected from @makefunai's newest standalone posts at or above
-  the pool floor (status 2129538928789303646); replies to other accounts are out of
-  the pool and were excluded.
-- The account owner posted all four quote-posts himself, from his own phone and his
-  own X account (@ahmadsubhan_), and liked each of the four pool posts from the same
-  account. Posting on the evening of 7 December left roughly 32 hours of organic
-  engagement accumulation before entries close (03:00 WIB, 9 December).
-- Verification: every live post was read back through FxTwitter's public API —
-  author, quote target, text and play code all confirmed against the record in
-  `POSTS.json`.
-- Submission: this repository is bundled and submitted with the make.fun kit CLI.
-- The record in `POSTS.json` is the single source of truth: `README.md`, `main.ts`
-  and this file all describe the same four posts, so the entry cannot drift
-  between documents.
+This file records how the entry for `boost-x-daily-20261207-2000` — "Boost make.fun's
+newest posts on X", the 7 December 2026, 20:00 UTC edition — came together, so a
+reviewer can retrace every step.
+
+## The four drafts
+
+The entrant's own agent wrote one draft per pool post. Each draft answers its pool
+post's own topic — Orion AI, ArtCraft, GainFrame, 3AK Sprinting in turn — and every
+draft names @makefunai and carries the entrant's play code,
+`makefun-amber-cinnamon-waffle`.
+
+## Picking the pool posts
+
+The pool was taken from @makefunai's newest standalone posts sitting at or above the
+pool floor, status 2129538928789303646. Posts that reply to other accounts are
+outside the pool, so they were left out.
+
+## Posting
+
+The account owner put up all four quote posts himself, from his own phone, on his
+own X account (@ahmadsubhan_), and liked each of the four pool posts from that same
+account. Going live on the evening of 7 December left about 32 hours for organic
+engagement to build up before entries close at 03:00 WIB on 9 December.
+
+## Checking the live posts
+
+Each live post was read back through FxTwitter's public API and matched against the
+record in `POSTS.json`: author, quote target, wording and play code were all
+confirmed.
+
+## Submitting
+
+The repository is bundled and submitted using the make.fun kit CLI.
+
+## One source of truth
+
+`POSTS.json` is the single record the other files describe. `README.md`, `main.ts`
+and this file all point at the same four posts, so the documents cannot drift apart
+from each other.
