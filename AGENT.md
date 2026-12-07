@@ -17,3 +17,6 @@
   author, quote target, text and play code all confirmed against the record in
   `POSTS.json`.
 - Submission: this repository is bundled and submitted with the make.fun kit CLI.
+- The record in `POSTS.json` is the single source of truth: `README.md`, `main.ts`
+  and this file all describe the same four posts, so the entry cannot drift
+  between documents.

@@ -11,7 +11,9 @@ one of [@makefunai](https://x.com/makefunai)'s newest posts, each in its own wor
 account. Score is organic engagement only: 1 point per like, 2 per repost, 2 per quote,
 summed over the four posts and read at entries close, 2026-12-08T20:00:00Z (03:00 WIB,
 9 December 2026). The top 50 share $100; results are due 22 December 2026. No coordinated
-engagement: no bought or botted likes, no quote chains, no pods.
+engagement: no bought or botted likes, no quote chains, no pods. Each quote post is a
+standalone take on its pool story — no two posts share wording beyond the required
+@makefunai mention and the play code.
 
 ## The pool posts we answer
 

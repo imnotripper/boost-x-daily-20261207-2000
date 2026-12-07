@@ -43,7 +43,8 @@ for (const post of record.posts) {
   console.log("");
 }
 
-// Verification checklist, checked against the record itself.
+// Verification checklist, checked against the record itself — it reads only
+// from POSTS.json, so the record and the checks can never drift apart.
 const poolPosts = record.posts.map((p) => p.pool_post);
 const statusId = (url: string): bigint => BigInt(url.split("/").pop() ?? "0");
 const floorId = statusId(record.pool_floor);
